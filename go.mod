@@ -3,7 +3,7 @@ module github.com/portapps/phyrox-portable
 go 1.27.0
 
 require (
-	github.com/pierrec/lz4/v3 v3.3.6
+	github.com/pierrec/lz4/v4 v4.2.0
 	github.com/pkg/errors v0.9.1
 	github.com/portapps/portapps/v3 v3.20.0
 	golang.org/x/sys v0.51.0
